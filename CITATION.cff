@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, these data or these outputs, please cite them as below."
+title: "Clinical waste streams and incineration in acute hospital trusts in England, 2018/19–2025/26: A longitudinal study (code, data and outputs)"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/sy142/clinical-waste-streams-incineration-england"
+authors:
+  - family-names: Yılmaz
+    given-names: Salim
+    affiliation: "Department of Healthcare Management, Faculty of Health Sciences, Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0003-2405-5084"
+keywords:
+  - clinical waste
+  - incineration
+  - hospital performance targets
+  - environmental sustainability
+  - Estates Returns Information Collection
+  - interrupted time series
+  - England

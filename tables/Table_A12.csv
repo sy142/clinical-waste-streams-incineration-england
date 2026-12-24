@@ -1,0 +1,14 @@
+﻿Comparison,Estimate (95% CI),P,Holm P,"P, outlying returns replaced","Holm P, outlying returns replaced"
+"Change in trend after 2022/23, incineration relative to alternative treatment (H₀₁), %",+22.3 (+6.1 to +41.0),0.006,0.055,<0.001,0.005
+"Change in incineration from 2022/23 to 2025/26, trusts meeting the target relative to the others (H₀₂), %",−4.4 (−32.6 to +35.6),0.801,1.000,0.887,1.000
+"Change after the target less change before it, trusts above the 20% line relative to the others (H₀₃), %",−17.6 (−40.8 to +14.8),0.252,1.000,0.207,1.000
+"Tonnes of incineration replaced by each added tonne of offensive waste at a given total, to 2022/23 and from 2022/23",0.50 and 0.18,0.130,1.000,<0.001,0.003
+"Part of the change in trend required by the 20% limit that was achieved, alternative treatment less incineration",+0.73 (−0.42 to +1.88),0.215,1.000,0.317,1.000
+"Median part of the gap above 20% closed by 2025/26 in the 43 trusts above it in both streams, alternative treatment and incineration, %",81 and 52,0.454,1.000,0.405,1.000
+"Odds of passing under the 20% line after 2022/23 relative to before, incineration relative to alternative treatment, three-year periods, %",−81.9 (−94.3 to −42.4),0.004,0.042,<0.001,0.003
+"The same odds from one year to the next, %",−50.7 (−77.4 to +7.8),0.077,0.689,0.069,0.550
+"Change in incineration for each 10 points closer to the ratio, 2022/23 to 2025/26, %",−4.2 (−13.6 to +6.1),0.410,1.000,0.531,1.000
+"The same change in each year from 2022/23, with trust and year effects, %",−11.2 (−15.6 to −6.6),<0.001,<0.001,<0.001,<0.001
+"Change in trend after 2022/23 in expenditure, incineration relative to alternative treatment, %",+27.2 (+13.6 to +42.5),<0.001,<0.001,,
+"Further change for each 10 points above the 20% line, incineration relative to alternative treatment, %",−2.1 (−18.7 to +17.9),0.822,1.000,0.759,1.000
+"Further change in trend in the 22 trusts that incinerated more than half of their waste before the target, %",−9.2 (−27.8 to +14.3),0.413,1.000,0.743,1.000

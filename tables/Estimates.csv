@@ -1,0 +1,369 @@
+﻿block,series,term,unit,estimate,lower,upper,p
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2018/19",trusts,83,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2018/19",trusts,102,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2018/19",trusts,5,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2019/20",trusts,82,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2019/20",trusts,102,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2019/20",trusts,6,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2020/21",trusts,61,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2020/21",trusts,112,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2020/21",trusts,1,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2021/22",trusts,61,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2021/22",trusts,114,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2021/22",trusts,1,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2022/23",trusts,60,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2022/23",trusts,113,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2022/23",trusts,3,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2023/24",trusts,50,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2023/24",trusts,97,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2023/24",trusts,11,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2024/25",trusts,54,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2024/25",trusts,95,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2024/25",trusts,11,,,
+Trusts and the line,Reported returns,"Trusts above 20% in incineration, 2025/26",trusts,55,,,
+Trusts and the line,Reported returns,"Trusts above 20% in alternative treatment, 2025/26",trusts,84,,,
+Trusts and the line,Reported returns,"Trusts meeting the target, 2025/26",trusts,20,,,
+Yearly trend,Reported returns,"Incineration, to 2022/23",%,-3.635096921,-8.835336802,1.861776478,0.1907945469
+Yearly trend,Reported returns,"Incineration, from 2022/23",%,-3.320551249,-9.316779606,3.072164511,0.3012735244
+Yearly trend,Reported returns,"Incineration, change in trend",%,0.3264110298,-9.203419883,10.8564743,0.9489746215
+Level in 2025/26,Reported returns,"Incineration, model relative to the earlier trend continued",%,0.9824328919,-25.14712719,36.23327162,0.9489746215
+Detectable change,Reported returns,Smallest fall in the yearly trend in incineration found with 80% power,%,-13.29557587,,,
+Level in 2025/26,Reported returns,"Incineration, reported",tonnes,37421.9,,,
+Level in 2025/26,Reported returns,"Incineration, model",tonnes,35977.39868,,,
+Level in 2025/26,Reported returns,"Incineration, earlier trend continued",tonnes,35627.38354,,,
+Level in 2025/26,Reported returns,"Incineration, reported relative to the earlier trend continued",%,5.036902175,,,
+Yearly trend,Reported returns,"Alternative treatment, to 2022/23",%,1.334223844,-2.916212691,5.770749234,0.5443534798
+Yearly trend,Reported returns,"Alternative treatment, from 2022/23",%,-16.86150915,-22.10529421,-11.26471831,2.770131856e-08
+Yearly trend,Reported returns,"Alternative treatment, change in trend",%,-17.95615766,-24.8842111,-10.3891184,1.097999967e-05
+Level in 2025/26,Reported returns,"Alternative treatment, model relative to the earlier trend continued",%,-44.77471394,-57.61680441,-28.04147544,1.097999967e-05
+Level in 2025/26,Reported returns,"Alternative treatment, reported",tonnes,41625.28,,,
+Level in 2025/26,Reported returns,"Alternative treatment, model",tonnes,41418.33416,,,
+Level in 2025/26,Reported returns,"Alternative treatment, earlier trend continued",tonnes,74998.85852,,,
+Level in 2025/26,Reported returns,"Alternative treatment, reported relative to the earlier trend continued",%,-44.49878195,,,
+Yearly trend,Reported returns,"Offensive waste, to 2022/23",%,9.569795877,6.242972456,13.00079328,6.266751905e-09
+Yearly trend,Reported returns,"Offensive waste, from 2022/23",%,21.76271351,16.3199184,27.46018572,3.194428959e-17
+Yearly trend,Reported returns,"Offensive waste, change in trend",%,11.12799156,4.750510868,17.89374969,0.000466842543
+Level in 2025/26,Reported returns,"Offensive waste, model relative to the earlier trend continued",%,37.23674093,14.93927386,63.85977072,0.000466842543
+Level in 2025/26,Reported returns,"Offensive waste, reported",tonnes,70797.32,,,
+Level in 2025/26,Reported returns,"Offensive waste, model",tonnes,73773.24424,,,
+Level in 2025/26,Reported returns,"Offensive waste, earlier trend continued",tonnes,53756.19076,,,
+Level in 2025/26,Reported returns,"Offensive waste, reported relative to the earlier trend continued",%,31.70077531,,,
+H01,Reported returns,"Change in trend, incineration relative to alternative treatment",%,22.2839011,6.081878734,40.96047928,0.005535251425
+H02,Reported returns,"Change in tonnes incinerated, trusts meeting the target relative to the others",%,-4.391252819,-32.59202095,35.60757446,0.8011745111
+H02,Reported returns,"Change in tonnes incinerated, adjusted for the share incinerated in 2022/23, trusts meeting the target relative to the others",%,-12.42100261,-36.33083203,20.46774015,0.4149057852
+H02,Reported returns,"Change in incineration per admission, trusts meeting the target relative to the others",%,-5.518939487,-34.17122363,35.60438591,0.7581344158
+H02,Reported returns,"Change in incineration per admission, adjusted for the share incinerated in 2022/23, trusts meeting the target relative to the others",%,-12.43154711,-36.9106187,21.5455562,0.4274501917
+H03,Reported returns,"Change after the target less change before it, trusts above the 20% line relative to the others",%,-17.59900723,-40.84813365,14.78798605,0.2524088732
+H03,Reported returns,"Trusts above the 20% line relative to the others, 2018/19 to 2021/22",%,-28.02656325,-46.03775166,-4.003710793,0.02521933991
+H03,Reported returns,"Trusts above the 20% line relative to the others, 2022/23 to 2025/26",%,-40.69317359,-54.98221006,-21.86867316,0.0002035736328
+H03,Reported returns,Trusts above the 20% line in 2018/19,trusts,83,,,
+H03,Reported returns,Trusts above the 20% line in 2022/23,trusts,60,,,
+Replacement,Reported returns,"Incineration replaced by each added tonne of offensive waste, to 2022/23",tonnes,0.5048721227,,,
+Replacement,Reported returns,"Incineration replaced by each added tonne of offensive waste, from 2022/23",tonnes,0.1844451211,,,0.1295517549
+Required change,Reported returns,Yearly change in the share of incineration required to reach 20% by 2025/26,%,-8.268568148,,,
+Required change,Reported returns,Yearly change in the share of alternative treatment required to reach 20% by 2025/26,%,-24.75694403,,,
+Required change,Reported returns,"Part of the required change in trend achieved, alternative treatment less incineration",ratio,0.7335537261,-0.4232153313,1.881759292,0.2148
+Gap closed,Reported returns,"Median part of the gap above 20% closed, alternative treatment",ratio,0.8129015351,,,
+Gap closed,Reported returns,"Median part of the gap above 20% closed, incineration",ratio,0.5189711162,,,0.454289932
+Gap closed,Reported returns,Trusts above 20% in both streams in 2022/23,trusts,43,,,
+Passing under the line,Reported returns,"Odds after 2022/23 relative to before, incineration relative to alternative treatment, three-year windows",%,-81.91528255,-94.31941474,-42.4254737,0.00379897033
+Passing under the line,Reported returns,"Odds after 2022/23 relative to before, incineration relative to alternative treatment, year by year",%,-50.66537654,-77.42859158,7.831333621,0.0765646673
+Approach to the ratio,Reported returns,"Incineration for each 10 points closer, 2022/23 to 2025/26",%,-4.236853615,-13.60381432,6.145660637,0.4097554936
+Approach to the ratio,Reported returns,"Incineration for each 10 points closer, year by year with trust and year effects",%,-11.23992238,-15.62736817,-6.624325823,4.028995515e-06
+H01,Expenditure,"Change in trend, incineration relative to alternative treatment",%,27.18957515,13.5554187,42.46073163,3.220146998e-05
+Distance from the line,Reported returns,"Extra response for each 10 points above the 20% line, incineration relative to alternative treatment",%,-2.116892465,-18.73232835,17.89562252,0.8216447389
+High incineration,Reported returns,"Extra change in trend, trusts incinerating more than half in 2018/19 to 2021/22",%,-9.151631439,-27.80474992,14.32090147,0.4130508399
+High incineration,Reported returns,Trusts incinerating more than half in 2018/19 to 2021/22,trusts,22,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2019/20","% of resamples, best fit",48.7,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2020/21",% of resamples,11.05,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2021/22",% of resamples,25.55,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2022/23",% of resamples,0.65,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2023/24",% of resamples,1.35,,,
+Year of the break chosen by the data,Reported returns,"Incineration, 2024/25",% of resamples,12.7,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2019/20",% of resamples,0.25,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2020/21",% of resamples,0.85,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2021/22",% of resamples,38.35,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2022/23","% of resamples, best fit",59.35,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2023/24",% of resamples,1.15,,,
+Year of the break chosen by the data,Reported returns,"Alternative treatment, 2024/25",% of resamples,0.05,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2019/20",% of resamples,0,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2020/21","% of resamples, best fit",99.95,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2021/22",% of resamples,0,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2022/23",% of resamples,0.05,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2023/24",% of resamples,0,,,
+Year of the break chosen by the data,Reported returns,"Offensive waste, 2024/25",% of resamples,0,,,
+Level in 2025/26,Reported returns,"Incineration, relative to 2018/19 and 2019/20",%,-14.80044064,-33.11756165,8.533197871,0.1946546192
+Level in 2025/26,Reported returns,"Alternative treatment, relative to 2018/19 and 2019/20",%,-37.06834657,-49.37792266,-21.76549815,3.042808244e-05
+H01,"Reported returns, trust by year effects","Change in trend, incineration relative to alternative treatment",%,21.99908673,4.620734373,42.26412434,0.01120972263
+H01,"Reported returns, trusts resampled","Change in trend, incineration relative to alternative treatment",%,22.2839011,7.14369886,38.84261716,0.0032
+H01,"Reported returns, each trust counted once",Median ratio of the two changes from 2022/23 to 2025/26,%,51.3223512,26.17797566,76.20005963,1.728780313e-05
+H01,"Reported returns, each trust counted once",Trusts with both streams in 2022/23 and 2025/26,trusts,128,,,
+H03,Reported returns,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2018/19 and 2019/20 relative to the others",%,5.205225442,-20.78368588,39.7204551,0.7259465183
+H03,Reported returns,Trusts above 20% in 2018/19 and 2019/20,trusts,86,,,
+H03,Reported returns,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2020/21 and 2021/22 relative to the others",%,0.6821399533,-24.24608803,33.81346312,0.9626426024
+H03,Reported returns,Trusts above 20% in 2020/21 and 2021/22,trusts,62,,,
+H03,Reported returns,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2019/20 to 2021/22 relative to the others",%,12.47289038,-15.13917789,49.06939098,0.4134629992
+H03,Reported returns,Trusts above 20% in 2019/20 to 2021/22,trusts,75,,,
+Change from 2020/21 to 2025/26,Reported returns,Incineration,%,-14.43925461,-33.43529776,7.857699223,
+Change from 2020/21 to 2025/26,Reported returns,Alternative treatment,%,-44.97824259,-53.81426971,-32.45651619,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2018/19",trusts,81,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2018/19",trusts,104,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2018/19",trusts,5,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2019/20",trusts,82,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2019/20",trusts,101,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2019/20",trusts,6,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2020/21",trusts,59,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2020/21",trusts,113,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2020/21",trusts,1,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2021/22",trusts,61,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2021/22",trusts,115,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2021/22",trusts,1,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2022/23",trusts,60,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2022/23",trusts,113,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2022/23",trusts,3,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2023/24",trusts,51,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2023/24",trusts,101,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2023/24",trusts,8,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2024/25",trusts,55,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2024/25",trusts,94,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2024/25",trusts,11,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in incineration, 2025/26",trusts,56,,,
+Trusts and the line,Outlying returns replaced,"Trusts above 20% in alternative treatment, 2025/26",trusts,84,,,
+Trusts and the line,Outlying returns replaced,"Trusts meeting the target, 2025/26",trusts,19,,,
+Yearly trend,Outlying returns replaced,"Incineration, to 2022/23",%,-1.535176201,-5.810822987,2.934560351,0.4945913112
+Yearly trend,Outlying returns replaced,"Incineration, from 2022/23",%,-4.138137534,-9.879919416,1.969468024,0.1798953492
+Yearly trend,Outlying returns replaced,"Incineration, change in trend",%,-2.643544397,-10.68279345,6.119300113,0.5423469736
+Level in 2025/26,Outlying returns replaced,"Incineration, model relative to the earlier trend continued",%,-7.722830778,-28.74663232,19.50418958,0.5423469736
+Detectable change,Outlying returns replaced,Smallest fall in the yearly trend in incineration found with 80% power,%,-11.5907189,,,
+Level in 2025/26,Outlying returns replaced,"Incineration, reported",tonnes,37056.33,,,
+Level in 2025/26,Outlying returns replaced,"Incineration, model",tonnes,35823.8547,,,
+Level in 2025/26,Outlying returns replaced,"Incineration, earlier trend continued",tonnes,38822.01308,,,
+Level in 2025/26,Outlying returns replaced,"Incineration, reported relative to the earlier trend continued",%,-4.5481492,,,
+Yearly trend,Outlying returns replaced,"Alternative treatment, to 2022/23",%,5.043548019,2.717887871,7.421863991,1.651025894e-05
+Yearly trend,Outlying returns replaced,"Alternative treatment, from 2022/23",%,-17.89232217,-22.31110215,-13.22221135,2.855802153e-12
+Yearly trend,Outlying returns replaced,"Alternative treatment, change in trend",%,-21.83463014,-26.40415722,-16.98138352,1.099078536e-15
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, model relative to the earlier trend continued",%,-52.24232655,-60.13792987,-42.7828167,1.099078536e-15
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, reported",tonnes,42054.185,,,
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, model",tonnes,41443.17042,,,
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, earlier trend continued",tonnes,86778.03466,,,
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, reported relative to the earlier trend continued",%,-51.53821452,,,
+Yearly trend,Outlying returns replaced,"Offensive waste, to 2022/23",%,9.442104238,6.348399031,12.62580621,6.961611112e-10
+Yearly trend,Outlying returns replaced,"Offensive waste, from 2022/23",%,20.75991897,15.7209336,26.01832336,4.167345337e-18
+Yearly trend,Outlying returns replaced,"Offensive waste, change in trend",%,10.34137164,4.67308451,16.3166095,0.0002548322818
+Level in 2025/26,Outlying returns replaced,"Offensive waste, model relative to the earlier trend continued",%,34.34302868,14.68459005,57.37118081,0.0002548322818
+Level in 2025/26,Outlying returns replaced,"Offensive waste, reported",tonnes,69574.315,,,
+Level in 2025/26,Outlying returns replaced,"Offensive waste, model",tonnes,72875.00955,,,
+Level in 2025/26,Outlying returns replaced,"Offensive waste, earlier trend continued",tonnes,54245.47166,,,
+Level in 2025/26,Outlying returns replaced,"Offensive waste, reported relative to the earlier trend continued",%,28.2582912,,,
+H01,Outlying returns replaced,"Change in trend, incineration relative to alternative treatment",%,24.55190294,9.985602996,41.04733804,0.000540434597
+H02,Outlying returns replaced,"Change in tonnes incinerated, trusts meeting the target relative to the others",%,-2.542796793,-31.7508379,39.16517309,0.8873122684
+H02,Outlying returns replaced,"Change in tonnes incinerated, adjusted for the share incinerated in 2022/23, trusts meeting the target relative to the others",%,-9.271625194,-35.38343963,27.39207948,0.574192122
+H02,Outlying returns replaced,"Change in incineration per admission, trusts meeting the target relative to the others",%,-3.221998598,-33.14876847,40.10185513,0.8622511393
+H02,Outlying returns replaced,"Change in incineration per admission, adjusted for the share incinerated in 2022/23, trusts meeting the target relative to the others",%,-8.896204415,-35.93244914,29.54922514,0.6039759555
+H03,Outlying returns replaced,"Change after the target less change before it, trusts above the 20% line relative to the others",%,-17.8141698,-39.41447133,11.4871956,0.2073002722
+H03,Outlying returns replaced,"Trusts above the 20% line relative to the others, 2018/19 to 2021/22",%,-19.87831274,-36.57877098,1.219810279,0.06312609409
+H03,Outlying returns replaced,"Trusts above the 20% line relative to the others, 2022/23 to 2025/26",%,-34.15132616,-48.6265602,-15.59747871,0.0009708952819
+H03,Outlying returns replaced,Trusts above the 20% line in 2018/19,trusts,81,,,
+H03,Outlying returns replaced,Trusts above the 20% line in 2022/23,trusts,60,,,
+Replacement,Outlying returns replaced,"Incineration replaced by each added tonne of offensive waste, to 2022/23",tonnes,0.7502375774,,,
+Replacement,Outlying returns replaced,"Incineration replaced by each added tonne of offensive waste, from 2022/23",tonnes,0.173825087,,,0.0002603619938
+Required change,Outlying returns replaced,Yearly change in the share of incineration required to reach 20% by 2025/26,%,-7.944432474,,,
+Required change,Outlying returns replaced,Yearly change in the share of alternative treatment required to reach 20% by 2025/26,%,-24.65320437,,,
+Required change,Outlying returns replaced,"Part of the required change in trend achieved, alternative treatment less incineration",ratio,0.5466087984,-0.550492931,1.592614164,0.3168
+Gap closed,Outlying returns replaced,"Median part of the gap above 20% closed, alternative treatment",ratio,0.7391022847,,,
+Gap closed,Outlying returns replaced,"Median part of the gap above 20% closed, incineration",ratio,0.4053087788,,,0.4051423721
+Gap closed,Outlying returns replaced,Trusts above 20% in both streams in 2022/23,trusts,43,,,
+Passing under the line,Outlying returns replaced,"Odds after 2022/23 relative to before, incineration relative to alternative treatment, three-year windows",%,-92.6965473,-98.2109271,-70.18543993,0.0002661815963
+Passing under the line,Outlying returns replaced,"Odds after 2022/23 relative to before, incineration relative to alternative treatment, year by year",%,-51.57987118,-77.82263234,5.716282955,0.06869311006
+Approach to the ratio,Outlying returns replaced,"Incineration for each 10 points closer, 2022/23 to 2025/26",%,-3.20907041,-12.5992255,7.189943163,0.5310245715
+Approach to the ratio,Outlying returns replaced,"Incineration for each 10 points closer, year by year with trust and year effects",%,-10.95583401,-15.75766429,-5.880298424,4.08454201e-05
+Distance from the line,Outlying returns replaced,"Extra response for each 10 points above the 20% line, incineration relative to alternative treatment",%,2.029922941,-10.26590884,16.01059354,0.7590578895
+High incineration,Outlying returns replaced,"Extra change in trend, trusts incinerating more than half in 2018/19 to 2021/22",%,-3.228388985,-20.4580144,17.73335337,0.7428783001
+High incineration,Outlying returns replaced,Trusts incinerating more than half in 2018/19 to 2021/22,trusts,22,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2019/20",% of resamples,13.15,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2020/21",% of resamples,22.85,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2021/22","% of resamples, best fit",46.45,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2022/23",% of resamples,1.7,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2023/24",% of resamples,3.75,,,
+Year of the break chosen by the data,Outlying returns replaced,"Incineration, 2024/25",% of resamples,12.1,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2019/20",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2020/21",% of resamples,4.65,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2021/22","% of resamples, best fit",51.85,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2022/23",% of resamples,43.5,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2023/24",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Alternative treatment, 2024/25",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2019/20",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2020/21","% of resamples, best fit",100,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2021/22",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2022/23",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2023/24",% of resamples,0,,,
+Year of the break chosen by the data,Outlying returns replaced,"Offensive waste, 2024/25",% of resamples,0,,,
+Level in 2025/26,Outlying returns replaced,"Incineration, relative to 2018/19 and 2019/20",%,-11.31471073,-28.87257929,10.57733367,0.2860900925
+Level in 2025/26,Outlying returns replaced,"Alternative treatment, relative to 2018/19 and 2019/20",%,-30.08289672,-41.76048328,-16.06384108,0.000124005704
+H01,"Outlying returns replaced, trust by year effects","Change in trend, incineration relative to alternative treatment",%,24.8803569,9.138682151,42.89254032,0.001229037749
+H01,"Outlying returns replaced, trusts resampled","Change in trend, incineration relative to alternative treatment",%,24.55190294,10.54789694,39.65247979,0.0002
+H01,"Outlying returns replaced, each trust counted once",Median ratio of the two changes from 2022/23 to 2025/26,%,50.5321446,25.9489729,72.77451608,2.39827159e-06
+H01,"Outlying returns replaced, each trust counted once",Trusts with both streams in 2022/23 and 2025/26,trusts,129,,,
+H03,Outlying returns replaced,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2018/19 and 2019/20 relative to the others",%,2.552839408,-22.84885294,36.31793268,0.8621849422
+H03,Outlying returns replaced,Trusts above 20% in 2018/19 and 2019/20,trusts,84,,,
+H03,Outlying returns replaced,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2020/21 and 2021/22 relative to the others",%,-1.026113494,-25.54549255,31.56799428,0.9433867407
+H03,Outlying returns replaced,Trusts above 20% in 2020/21 and 2021/22,trusts,60,,,
+H03,Outlying returns replaced,"Incineration in 2025/26 relative to 2022/23, trusts above 20% in 2019/20 to 2021/22 relative to the others",%,9.245526851,-18.04330871,45.62063144,0.5464884811
+H03,Outlying returns replaced,Trusts above 20% in 2019/20 to 2021/22,trusts,75,,,
+Change from 2020/21 to 2025/26,Outlying returns replaced,Incineration,%,-13.82242825,-33.2545263,9.235717035,
+Change from 2020/21 to 2025/26,Outlying returns replaced,Alternative treatment,%,-44.61646239,-53.22363203,-32.06078762,
+H01,"Reported returns, NHS providers outside the sample","Change in trend, incineration relative to alternative treatment",%,-36.56033002,-82.21380596,126.2761621,0.4830559332
+H01,"Reported returns, NHS providers outside the sample",Providers,trusts,65,,,
+H01,"Outlying returns replaced, NHS providers outside the sample","Change in trend, incineration relative to alternative treatment",%,67.15954932,19.65125689,133.5313114,0.0025985806
+H01,"Outlying returns replaced, NHS providers outside the sample",Providers,trusts,65,,,
+H01,"Reported returns, without 2020/21 and 2021/22","Change in trend, incineration relative to alternative treatment",%,24.16209272,11.25291022,38.56918653,0.0001116536848
+H01,"Reported returns, without 2018/19","Change in trend, incineration relative to alternative treatment",%,20.93541549,6.247687512,37.65358158,0.004010995347
+H01,"Reported returns, without Royal Cornwall Hospitals","Change in trend, incineration relative to alternative treatment",%,20.85798755,4.855914135,39.30213927,0.008940892567
+H01,"Reported returns, without Imperial College Healthcare","Change in trend, incineration relative to alternative treatment",%,21.01291463,5.05520762,39.39457013,0.008205801884
+H01,"Reported returns, municipal waste added to alternative treatment","Change in trend, incineration relative to alternative treatment",%,20.09121677,4.697238291,37.74862242,0.008901769396
+H01,"Reported returns, municipal waste added to incineration","Change in trend, incineration relative to alternative treatment",%,24.08624143,7.231983636,43.58957832,0.003762349345
+H01,"Reported returns, break placed after 2019/20, returns to 2022/23","Change in trend, incineration relative to alternative treatment",%,5.111661698,-21.56121504,40.85457126,0.7385167279
+H01,"Reported returns, break placed after 2020/21, returns to 2022/23","Change in trend, incineration relative to alternative treatment",%,5.455000368,-25.52581691,49.32365339,0.7647204911
+H01,"Reported returns, break placed after 2021/22, returns to 2022/23","Change in trend, incineration relative to alternative treatment",%,-2.91145184,-39.84565253,56.69999891,0.9037130364
+Holm,Reported returns,"H01, family of eleven, three-year forms",P,0.04981726283,,,
+Holm,Reported returns,"H02, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"H03, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"Replacement, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"Required, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"Gap, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"Passing, family of eleven, three-year forms",P,0.0379897033,,,
+Holm,Reported returns,"Approach, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"Spending, family of eleven, three-year forms",P,0.0003542161697,,,
+Holm,Reported returns,"Distance, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"High, family of eleven, three-year forms",P,1,,,
+Holm,Reported returns,"H01, family of eleven, three-year and year-by-year forms",P,0.0442820114,,,
+Holm,Reported returns,"H02, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"H03, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"Replacement, family of eleven, three-year and year-by-year forms",P,0.9068622844,,,
+Holm,Reported returns,"Required, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"Gap, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"Passing, family of eleven, three-year and year-by-year forms",P,0.03419073297,,,
+Holm,Reported returns,"Approach yearly, family of eleven, three-year and year-by-year forms",P,4.431895066e-05,,,
+Holm,Reported returns,"Spending, family of eleven, three-year and year-by-year forms",P,0.0003220146998,,,
+Holm,Reported returns,"Distance, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"High, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Reported returns,"H01, family of eleven, year-by-year and three-year forms",P,0.05535251425,,,
+Holm,Reported returns,"H02, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"H03, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"Replacement, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"Required, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"Gap, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"Passing yearly, family of eleven, year-by-year and three-year forms",P,0.6890820057,,,
+Holm,Reported returns,"Approach, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"Spending, family of eleven, year-by-year and three-year forms",P,0.0003542161697,,,
+Holm,Reported returns,"Distance, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"High, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Reported returns,"H01, family of eleven, year-by-year forms",P,0.04981726283,,,
+Holm,Reported returns,"H02, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"H03, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"Replacement, family of eleven, year-by-year forms",P,0.9068622844,,,
+Holm,Reported returns,"Required, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"Gap, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"Passing yearly, family of eleven, year-by-year forms",P,0.6125173384,,,
+Holm,Reported returns,"Approach yearly, family of eleven, year-by-year forms",P,4.431895066e-05,,,
+Holm,Reported returns,"Spending, family of eleven, year-by-year forms",P,0.0003220146998,,,
+Holm,Reported returns,"Distance, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"High, family of eleven, year-by-year forms",P,1,,,
+Holm,Reported returns,"H01, family of thirteen",P,0.05535251425,,,
+Holm,Reported returns,"H02, family of thirteen",P,1,,,
+Holm,Reported returns,"H03, family of thirteen",P,1,,,
+Holm,Reported returns,"Replacement, family of thirteen",P,1,,,
+Holm,Reported returns,"Required, family of thirteen",P,1,,,
+Holm,Reported returns,"Gap, family of thirteen",P,1,,,
+Holm,Reported returns,"Passing, family of thirteen",P,0.04178867363,,,
+Holm,Reported returns,"Passing yearly, family of thirteen",P,0.6890820057,,,
+Holm,Reported returns,"Approach, family of thirteen",P,1,,,
+Holm,Reported returns,"Approach yearly, family of thirteen",P,5.237694169e-05,,,
+Holm,Reported returns,"Spending, family of thirteen",P,0.0003864176397,,,
+Holm,Reported returns,"Distance, family of thirteen",P,1,,,
+Holm,Reported returns,"High, family of thirteen",P,1,,,
+Holm,Reported returns,"H01, family of sixteen",P,0.07195826853,,,
+Raw,Reported returns,H01,P,0.005535251425,,,
+Raw,Reported returns,H02,P,0.8011745111,,,
+Raw,Reported returns,H03,P,0.2524088732,,,
+Raw,Reported returns,Replacement,P,0.1295517549,,,
+Raw,Reported returns,Required,P,0.2148,,,
+Raw,Reported returns,Gap,P,0.454289932,,,
+Raw,Reported returns,Passing,P,0.00379897033,,,
+Raw,Reported returns,Passing yearly,P,0.0765646673,,,
+Raw,Reported returns,Approach,P,0.4097554936,,,
+Raw,Reported returns,Approach yearly,P,4.028995515e-06,,,
+Raw,Reported returns,Spending,P,3.220146998e-05,,,
+Raw,Reported returns,Distance,P,0.8216447389,,,
+Raw,Reported returns,High,P,0.4130508399,,,
+Holm,Outlying returns replaced,"H01, family of eleven, three-year forms",P,0.004323476776,,,
+Holm,Outlying returns replaced,"H02, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"H03, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Replacement, family of eleven, three-year forms",P,0.002603619938,,,
+Holm,Outlying returns replaced,"Required, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Gap, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Passing, family of eleven, three-year forms",P,0.002603619938,,,
+Holm,Outlying returns replaced,"Approach, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Spending, family of eleven, three-year forms",P,0.0003542161697,,,
+Holm,Outlying returns replaced,"Distance, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"High, family of eleven, three-year forms",P,1,,,
+Holm,Outlying returns replaced,"H01, family of eleven, three-year and year-by-year forms",P,0.003783042179,,,
+Holm,Outlying returns replaced,"H02, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"H03, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Replacement, family of eleven, three-year and year-by-year forms",P,0.002343257945,,,
+Holm,Outlying returns replaced,"Required, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Gap, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Passing, family of eleven, three-year and year-by-year forms",P,0.002343257945,,,
+Holm,Outlying returns replaced,"Approach yearly, family of eleven, three-year and year-by-year forms",P,0.000408454201,,,
+Holm,Outlying returns replaced,"Spending, family of eleven, three-year and year-by-year forms",P,0.0003542161697,,,
+Holm,Outlying returns replaced,"Distance, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"High, family of eleven, three-year and year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"H01, family of eleven, year-by-year and three-year forms",P,0.004863911373,,,
+Holm,Outlying returns replaced,"H02, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"H03, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Replacement, family of eleven, year-by-year and three-year forms",P,0.002603619938,,,
+Holm,Outlying returns replaced,"Required, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Gap, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Passing yearly, family of eleven, year-by-year and three-year forms",P,0.5495448805,,,
+Holm,Outlying returns replaced,"Approach, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"Spending, family of eleven, year-by-year and three-year forms",P,0.0003542161697,,,
+Holm,Outlying returns replaced,"Distance, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"High, family of eleven, year-by-year and three-year forms",P,1,,,
+Holm,Outlying returns replaced,"H01, family of eleven, year-by-year forms",P,0.004323476776,,,
+Holm,Outlying returns replaced,"H02, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"H03, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Replacement, family of eleven, year-by-year forms",P,0.002343257945,,,
+Holm,Outlying returns replaced,"Required, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Gap, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"Passing yearly, family of eleven, year-by-year forms",P,0.4808517704,,,
+Holm,Outlying returns replaced,"Approach yearly, family of eleven, year-by-year forms",P,0.000408454201,,,
+Holm,Outlying returns replaced,"Spending, family of eleven, year-by-year forms",P,0.0003542161697,,,
+Holm,Outlying returns replaced,"Distance, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"High, family of eleven, year-by-year forms",P,1,,,
+Holm,Outlying returns replaced,"H01, family of thirteen",P,0.004863911373,,,
+Holm,Outlying returns replaced,"H02, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"H03, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"Replacement, family of thirteen",P,0.002863981932,,,
+Holm,Outlying returns replaced,"Required, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"Gap, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"Passing, family of thirteen",P,0.002863981932,,,
+Holm,Outlying returns replaced,"Passing yearly, family of thirteen",P,0.5495448805,,,
+Holm,Outlying returns replaced,"Approach, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"Approach yearly, family of thirteen",P,0.0004901450412,,,
+Holm,Outlying returns replaced,"Spending, family of thirteen",P,0.0004186191097,,,
+Holm,Outlying returns replaced,"Distance, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"High, family of thirteen",P,1,,,
+Holm,Outlying returns replaced,"H01, family of sixteen",P,0.006485215164,,,
+Raw,Outlying returns replaced,H01,P,0.000540434597,,,
+Raw,Outlying returns replaced,H02,P,0.8873122684,,,
+Raw,Outlying returns replaced,H03,P,0.2073002722,,,
+Raw,Outlying returns replaced,Replacement,P,0.0002603619938,,,
+Raw,Outlying returns replaced,Required,P,0.3168,,,
+Raw,Outlying returns replaced,Gap,P,0.4051423721,,,
+Raw,Outlying returns replaced,Passing,P,0.0002661815963,,,
+Raw,Outlying returns replaced,Passing yearly,P,0.06869311006,,,
+Raw,Outlying returns replaced,Approach,P,0.5310245715,,,
+Raw,Outlying returns replaced,Approach yearly,P,4.08454201e-05,,,
+Raw,Outlying returns replaced,Spending,P,3.220146998e-05,,,
+Raw,Outlying returns replaced,Distance,P,0.7590578895,,,
+Raw,Outlying returns replaced,High,P,0.7428783001,,,

@@ -1,0 +1,24 @@
+{
+  "title": "Clinical waste streams and incineration in acute hospital trusts in England, 2018/19–2025/26: A longitudinal study (code, data and outputs)",
+  "upload_type": "software",
+  "description": "<p>Analysis code (Python), input data and outputs of a study of all 133 acute hospital trusts in England, 2018/19–2025/26. The study follows the weight of clinical waste sent to high temperature incineration, to alternative treatment and to the offensive waste stream through eight annual returns of the Estates Returns Information Collection, and tests whether the yearly trends in incineration and alternative treatment changed by the same proportion after 2022/23, the year in which the national 20:20:60 target was set. The main model is a Poisson regression with an effect for each trust and stream and standard errors clustered by trust. The repository also holds the comparisons adjusted by the Holm method, the sensitivity analyses, modelled emissions, expenditure at constant prices and incineration in relation to hospital activity. All inputs are public files of NHS England and HM Treasury, included with their addresses and checksums.</p>",
+  "creators": [
+    {
+      "name": "Yılmaz, Salim",
+      "affiliation": "Department of Healthcare Management, Faculty of Health Sciences, Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye",
+      "orcid": "0000-0003-2405-5084"
+    }
+  ],
+  "keywords": [
+    "clinical waste",
+    "incineration",
+    "hospital performance targets",
+    "environmental sustainability",
+    "Estates Returns Information Collection",
+    "interrupted time series",
+    "England"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

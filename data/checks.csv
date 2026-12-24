@@ -1,0 +1,139 @@
+measure,calculated,reported,step
+"Incineration, tonnes, 2022/23",38821.434,38821,1
+"Incineration, tonnes, 2025/26",37421.9,37422,1
+"Alternative treatment, tonnes, 2022/23",70343.96,70344,1
+"Alternative treatment, tonnes, 2025/26",41625.28,41625,1
+"Offensive waste, tonnes, 2022/23",40663.68,40664,1
+"Offensive waste, tonnes, 2025/26",70797.32,70797,1
+"Three streams, tonnes, 2022/23",149829.074,149829,1
+"Three streams, tonnes, 2025/26",149844.5,149844,1
+Tonnes lost by alternative treatment for every 100 gained by offensive waste,95.304,95,1
+Tonnes lost by incineration for every 100 gained by offensive waste,4.644,5,1
+"Change in alternative treatment, %",-40.826,-41,1
+"Change in offensive waste, %",74.105,74,1
+"Change in incineration, %",-3.605,-3.6,0.1
+"Share of incineration, 2022/23, %",25.91,25.9,0.1
+"Share of incineration, 2025/26, %",24.974,25.0,0.1
+"Change in alternative treatment since 2020/21, %",-44.978,-45,1
+"Change in incineration since 2020/21, %",-14.439,-14,1
+Fall in alternative treatment as a fraction of the strategy's estimate,0.738,0.75,0.25
+Fall in incineration as a fraction of the strategy's estimate,0.411,0.4,0.1
+Trusts in which the share of offensive waste rose,116,116,1
+Trusts in which the share of incineration also rose,48,48,1
+Trusts in which the share of incineration fell,68,68,1
+Net change in incinerated tonnes in the 48 trusts,2907.726,2908,1
+Net change in incinerated tonnes in the 68 trusts,-7413.61,-7414,1
+"Trusts that met the target, 2022/23",3,3,1
+"Trusts that met the target, 2025/26",20,20,1
+Trusts on target that incinerated more,9,9,1
+Trusts on target that began at or below 20%,14,14,1
+Trusts that incinerated more among the 14,9,9,1
+Net change in incinerated tonnes in the 14 trusts,227.956,228,1
+Trusts on target that began above 20%,6,6,1
+Trusts that incinerated less among the 6,6,6,1
+Net change in incinerated tonnes in the 6 trusts,-985.66,-986,1
+Trusts among the 6 in which a decrease was required by arithmetic,4,4,1
+Trusts among the 14 in which a decrease was required by arithmetic,1,1,1
+Net change in incinerated tonnes in the 20 trusts,-757.704,-758,1
+Trusts at or below 20% in both years,58,58,1
+Trusts that incinerated more among the 58,23,23,1
+Trusts that incinerated less among the 58,35,35,1
+Net change in incinerated tonnes in the 58 trusts,-700.984,-701,1
+Trusts above half in all four returns,9,9,1
+"Part of the three streams in the nine trusts, 2025/26, %",8.657,8.7,0.1
+"Part of all incineration in the nine trusts, 2025/26, %",31.152,31.2,0.1
+"Incineration in the nine trusts, tonnes, 2022/23",10010.26,10010,1
+"Incineration in the nine trusts, tonnes, 2025/26",11657.85,11658,1
+Other trusts,124,124,1
+"Change in incineration in the other trusts, %",-10.576,-10.6,0.1
+"Change in incineration in the nine trusts, %",16.459,16.5,0.1
+"Part of the net rise in the nine trusts that came from Royal Cornwall, %",96.946,97,1
+"Royal Cornwall, incinerated tonnes, 2024/25",1156.97,1157,1
+"Royal Cornwall, incinerated tonnes, 2025/26",2713.56,2714,1
+"Change in the nine trusts with Royal Cornwall kept at 2024/25, %",0.909,0.9,0.1
+"National change with Royal Cornwall kept at 2024/25, %",-7.615,-7.6,0.1
+Trusts with complete activity data,131,131,1
+"Incineration per 1,000 admissions in the nine trusts, kg, 2025/26",9079.853,9080,1
+"Incineration per 1,000 admissions in the other trusts, kg, 2025/26",1579.376,1579,1
+"Incineration per 1,000 admissions in the 131 trusts, kg, 2022/23",2466.952,2467,1
+"Incineration per 1,000 admissions in the 131 trusts, kg, 2025/26",2137.583,2138,1
+"Change in admissions, %",12.177,12,1
+"Change in occupied bed days, %",0.568,0.6,0.1
+"Emissions with the NHS factors, tonnes CO2e, 2022/23",61129.235,61129,1
+"Emissions with the NHS factors, tonnes CO2e, 2025/26",50190.956,50191,1
+"Change in emissions with the NHS factors, %",-17.894,-18,1
+"Change in emissions with the NHS factors since 2020/21, %",-25.274,-25,1
+"Part of incineration in emissions with the NHS factors, 2022/23, %",57.238,57,1
+"Part of incineration in emissions with the NHS factors, 2025/26, %",67.199,67,1
+"Emissions with the published factors, tonnes CO2e, 2022/23",91845.19,91845,1
+"Emissions with the published factors, tonnes CO2e, 2025/26",81504.438,81504,1
+"Change in emissions with the published factors, %",-11.259,-11,1
+"Change in emissions with the published factors since 2020/21, %",-15.658,-16,1
+"Part of incineration in emissions with the published factors, 2022/23, %",45.396,45,1
+"Part of incineration in emissions with the published factors, 2025/26, %",49.312,49,1
+Trusts on target that also incinerated more per admission,7,7,1
+Trusts among the 7 that also incinerated more tonnes,7,7,1
+"Change in emissions in the 7 trusts with the NHS factors, tonnes CO2e",-115.482,-115,1
+"Change in emissions in the 7 trusts with the published factors, tonnes CO2e",46.836,47,1
+"Saving from a tonne leaving incineration relative to one leaving alternative treatment, NHS factors",2.604,2.6,0.1
+"Saving from a tonne leaving incineration relative to one leaving alternative treatment, published factors",2.578,2.6,0.1
+"Saving from a tonne leaving incineration relative to one leaving alternative treatment, published factors with offensive waste as domestic waste",2.272,2.3,0.1
+"Alternative treatment, tonnes, 2018/19",71188.62,71189,1
+"Alternative treatment, tonnes, 2019/20",61098.64,61099,1
+"Plymouth, share of incineration, 2024/25, %",85.879,86,1
+"Southampton, share of incineration, 2023/24, %",98.511,99,1
+"Clinical waste sent to municipal plants, tonnes, 2022/23",1359.12,1359,1
+"Clinical waste sent to municipal plants, tonnes, 2025/26",3160.6,3161,1
+Trusts on target if lower incineration per admission is required,12,12,1
+Trusts on target if waste sent to municipal plants is counted,18,18,1
+Trusts on target under both conditions,10,10,1
+"Imperial, alternative treatment, tonnes, 2023/24",1334.02,1334,1
+"Imperial, alternative treatment, tonnes, 2024/25",3.33,3,1
+"Imperial, waste sent to municipal plants, tonnes, 2024/25",1301.68,1302,1
+"Imperial, waste sent to municipal plants, tonnes, 2025/26",1111.22,1111,1
+"Imperial, share of offensive waste with municipal waste in the total, %",45.385,45,1
+Trusts certain to have met the target with errors of up to 5%,15,15,1
+"Trusts among these certain to have incinerated more, errors of up to 5%",5,5,1
+Trusts certain to have met the target with errors of up to 10%,6,6,1
+"Trusts among these certain to have incinerated more, errors of up to 10%",1,1,1
+"Change in incineration per occupied bed, %",-3.35,-3,1
+"Expenditure at 2025/26 prices, £ million, 2022/23",86.208,86.2,0.1
+"Expenditure at 2025/26 prices, £ million, 2025/26",87.1,87.1,0.1
+"Part of the three streams of all NHS providers reported by acute trusts, 2025/26, %",95.1,95,1
+Trusts that met both further conditions and incinerated fewer tonnes,9,9,1
+Weights replaced by the screening,,84,1
+"Weights replaced by the screening, 2018/19",,27,1
+"Incineration after screening, tonnes, 2018/19",,43659,1
+"Alternative treatment after screening, tonnes, 2018/19",,60745,1
+"Offensive waste after screening, tonnes, 2018/19",,30985,1
+"Incineration after screening, tonnes, 2019/20",,39909,1
+"Alternative treatment after screening, tonnes, 2019/20",,59552,1
+"Offensive waste after screening, tonnes, 2019/20",,33685,1
+"Incineration after screening, tonnes, 2020/21",,43000,1
+"Alternative treatment after screening, tonnes, 2020/21",,75933,1
+"Offensive waste after screening, tonnes, 2020/21",,26900,1
+"Incineration after screening, tonnes, 2021/22",,45669,1
+"Alternative treatment after screening, tonnes, 2021/22",,73230,1
+"Offensive waste after screening, tonnes, 2021/22",,38203,1
+"Incineration after screening, tonnes, 2022/23",,39078,1
+"Alternative treatment after screening, tonnes, 2022/23",,71267,1
+"Offensive waste after screening, tonnes, 2022/23",,42079,1
+"Incineration after screening, tonnes, 2023/24",,37128,1
+"Alternative treatment after screening, tonnes, 2023/24",,60795,1
+"Offensive waste after screening, tonnes, 2023/24",,51282,1
+"Incineration after screening, tonnes, 2024/25",,36449,1
+"Alternative treatment after screening, tonnes, 2024/25",,49897,1
+"Offensive waste after screening, tonnes, 2024/25",,64643,1
+"Incineration after screening, tonnes, 2025/26",,37056,1
+"Alternative treatment after screening, tonnes, 2025/26",,42054,1
+"Offensive waste after screening, tonnes, 2025/26",,69574,1
+"Change in incineration after screening, %",,-5.2,0.1
+"Change in alternative treatment after screening, %",,-41.0,0.1
+"Change in offensive waste after screening, %",,65.3,0.1
+"Change in incineration after screening and with Royal Cornwall kept at 2024/25, %",,-9.2,0.1
+Trusts on target after screening,,19,1
+Trusts on target after screening that incinerated more tonnes,,9,1
+Trusts above half in every return after screening,,10,1
+Increases below 16 tonnes among the nine trusts on target,,6,1
+Tonnes added by the nine trusts on target,,308,1
+Tonnes added by the two largest of the nine,,229,1

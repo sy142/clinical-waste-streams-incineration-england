@@ -1,0 +1,30 @@
+﻿Analysis,"Difference, % (95% CI)",P
+A. Returns,,
+As reported (main estimate),+22.3 (+6.1 to +41.0),0.006
+Returns out of line with the two nearest years replaced,+24.6 (+10.0 to +41.0),<0.001
+B. Years and trusts left out,,
+Without 2020/21 and 2021/22,+24.2 (+11.3 to +38.6),<0.001
+Without 2018/19,+20.9 (+6.2 to +37.7),0.004
+Without Royal Cornwall Hospitals,+20.9 (+4.9 to +39.3),0.009
+Without Imperial College Healthcare,+21.0 (+5.1 to +39.4),0.008
+C. Clinical waste sent to municipal plants,,
+Added to alternative treatment,+20.1 (+4.7 to +37.7),0.009
+Added to incineration,+24.1 (+7.2 to +43.6),0.004
+D. An effect for each trust in each year,,
+Reported returns,+22.0 (+4.6 to +42.3),0.011
+Outlying returns replaced,+24.9 (+9.1 to +42.9),0.001
+E. Trusts resampled,,
+Reported returns,+22.3 (+7.1 to +38.8),0.003
+Outlying returns replaced,+24.6 (+10.5 to +39.7),<0.001
+F. Each trust counted once,,
+Reported returns (128 trusts),+51.3 (+26.2 to +76.2),<0.001
+Outlying returns replaced (129 trusts),+50.5 (+25.9 to +72.8),<0.001
+"G. Break placed before the strategy, returns to 2022/23",,
+After 2019/20,+5.1 (−21.6 to +40.9),0.739
+After 2020/21,+5.5 (−25.5 to +49.3),0.765
+After 2021/22,−2.9 (−39.8 to +56.7),0.904
+H. Expenditure on the two streams,,
+Reported expenditure,+27.2 (+13.6 to +42.5),<0.001
+I. NHS providers outside the sample,,
+Reported returns (65 providers),−36.6 (−82.2 to +126.3),0.483
+Outlying returns replaced (65 providers),+67.2 (+19.7 to +133.5),0.003
