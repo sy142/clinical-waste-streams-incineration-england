@@ -1,5 +1,7 @@
 # Clinical waste streams and incineration in acute hospital trusts in England, 2018/19–2025/26: A longitudinal study
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25606578.svg)](https://doi.org/10.5281/zenodo.25606578)
+
 This repository contains the analysis code, the input data and the tables and figures of a study of all 133 acute hospital trusts in England. The study follows the weight of clinical waste sent to high temperature incineration, to alternative treatment and to the offensive waste stream through eight annual returns of the Estates Returns Information Collection, and it tests whether the yearly trends in incineration and alternative treatment changed by the same proportion after 2022/23, the year in which the national 20:20:60 target was set.
 
 The analysis comprises:

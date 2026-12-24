@@ -4,6 +4,7 @@ title: "Clinical waste streams and incineration in acute hospital trusts in Engl
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/sy142/clinical-waste-streams-incineration-england"
+doi: 10.5281/zenodo.25606578
 authors:
   - family-names: Yılmaz
     given-names: Salim
